@@ -38,8 +38,8 @@ function render(){
  append(tr,"td",r.audience||"General");const cond=append(tr,"td",r.free_route);append(cond,"span",r.badge_condition,"sub");
  const evidence=append(tr,"td"), yes=r.review_status==="official-checked";append(evidence,"span",yes?"Official-source check":"Source lead",yes?"tag":"tag lead");
  append(evidence,"span",(yes?"Official page read":"Source link check")+(r.checked_on?" · "+r.checked_on:""),"sub");
- if(!yes)append(evidence,"span",r.submission_method,"sub");
- const links=append(evidence,"div","","actions");link(links,yes?"Submission route":"Listed route",r.submission_url);if(r.official_source!==r.submission_url)link(links,yes?"Official rules":"Platform site",r.official_source);
+ if(!yes)append(evidence,"span",[r.submission_method,r.data_source].filter(Boolean).join(" · "),"sub");
+ const links=append(evidence,"div","","actions");link(links,yes?"Submission route":"Source link",r.submission_url);if(r.official_source!==r.submission_url)link(links,yes?"Official rules":"Platform site",r.official_source);
  }
  el("pager").hidden=pages<=1;el("prev").disabled=page===1;el("next").disabled=page===pages;el("page").textContent=page+" / "+pages;
 }
