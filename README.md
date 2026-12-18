@@ -12,6 +12,10 @@ A searchable directory of places to submit an independent website or tool.
 
 The directory does not promise publication, a followed link, indexing, rankings, or traffic. A submission receipt is not evidence of a live backlink.
 
+## Free backlink evidence checker
+
+[Open the checker](https://daligao.github.io/free-website-submission-directory/backlink-checker.html) to inspect pasted public-page HTML for a matching link, link qualifiers, a canonical declaration, and HTML noindex hints. It runs entirely in your browser, without submitting your data. It does not prove live access, indexing, or ranking impact.
+
 ## Built by Chinese Fortune Tools
 
 We started this directory while looking for relevant places to share [Chinese Fortune Tools](https://chinesefortunetools.com/), a collection of free tools for exploring Chinese culture, including a [Feng Shui Room Planner](https://chinesefortunetools.com/feng-shui/room-planner/), Chinese zodiac calculators, and lunar calendar tools.
