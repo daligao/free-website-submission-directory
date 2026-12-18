@@ -5,8 +5,10 @@ A searchable directory of places to submit an independent website or tool.
 
 ## What is in the list?
 
+**3,617 public channels**, deduplicated by domain.
+
 - **10 official-source checks:** we reviewed the platform's own pricing, submission page, or documentation. We did not submit to every platform or complete every form.
-- **500 source leads:** a filtered, deduplicated selection of reports of free or freemium submission routes. Recheck the route, its eligibility and any badge condition before using it. The source's last link-check date is not a new fee or CAPTCHA check.
+- **3,607 source leads:** public candidate links, not individually checked. Some sources report a free route; others do not state pricing. A reference page may not be a submission form. Before using a lead, check pricing, eligibility, and badge or return-link rules on the official site.
 
 The directory does not promise publication, a followed link, indexing, rankings, or traffic. A submission receipt is not evidence of a live backlink.
 
@@ -19,6 +21,8 @@ If you fork or adapt the directory, retain the applicable data credits below. Th
 ## Data credits
 
 **Data: [launch-directories by Victor Studios](https://github.com/victor-studios/launch-directories) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Includes data from [Listaify](https://listaify.com) (CC BY 4.0).** We selected, deduplicated, normalized and relabeled source rows, kept the underlying link-check dates, and removed private workflow data and tracking parameters. The original license applies to the derived source rows.
+
+Additional public data sources and applicable notices are documented in [DATA-SOURCES.md](./DATA-SOURCES.md). The import skips private workbooks and records, known risk or inactive entries, known paid-only or mandatory-link paths, and standalone subreddit posts. Unknown pricing is not considered free.
 
 Official-source rows reference the platform's own public rules; see the CSV for the links and dates.
 
