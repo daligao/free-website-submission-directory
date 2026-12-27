@@ -48,3 +48,7 @@
 ## 2026-12-27 — Editorial and launch submission checks
 
 - Updated 18 public-source conditions, including a public AI-tool review form, account requirements, vote or badge requirements and paused submissions. Added 16 newly checked records. Now 191 official-source checks and 3,462 source leads. No private submission data included.
+
+## 2026-12-27 — Submission route and eligibility checks
+
+- Updated 25 public official route conditions including paid, login, reciprocal-link, manual-only, and editorial review restrictions. Catalog remains 3,653 records: 216 official-source checks and 3,437 leads.
