@@ -56,3 +56,7 @@
 ## 2026-12-27 — Editor-reviewed listing routes
 
 - Updated 19 public submission conditions, including open free editing routes, sign-in requirements, and editorial scope limits. Catalog remains 3,653 records: 235 official-source checks and 3,418 leads.
+
+## 2026-12-27 — Free route restrictions and pricing audit
+
+- Updated 18 public source conditions, including fee, sign-in, required build details, and editorial limitations. Catalog remains 3,653 records: 253 official-source checks and 3,400 leads.
