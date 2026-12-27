@@ -12,6 +12,13 @@ A searchable directory of places to submit an independent website or tool.
 
 The directory does not promise publication, a followed link, indexing, rankings, or traffic. A submission receipt is not evidence of a live backlink.
 
+## Search, filter and reuse
+
+- [Official-source checks](https://daligao.github.io/free-website-submission-directory/official-checks.html): a static, linkable shortlist of dated official-page evidence.
+- [Interactive browser](https://daligao.github.io/free-website-submission-directory/): filter by audience, pricing evidence, submission method, badge condition and source; export the filtered data in CSV or JSON and share the exact search.
+- [Data dictionary](./DATA-DICTIONARY.md) · [Citation metadata](./CITATION.cff) · [Changelog](./CHANGELOG.md).
+- All filtering is local in the browser. No accounts, third-party trackers or submissions are required to use this directory.
+
 ## Source registry and maintenance
 
 [Upstream sources and integration status](./SOURCES.md) · [How to maintain and verify the directory](./MAINTENANCE.md).
@@ -41,3 +48,7 @@ Official-source rows reference the platform's own public rules; see the CSV for 
 Please include the platform, an official source, the rule that changed, and the date you checked. Do not post private contacts, account information, receipts, or requests for reciprocal links.
 
 The webpage reads `directories.csv` directly. To preview it locally, serve the repository over HTTP (for example, `python3 -m http.server`) instead of opening the HTML as a file.
+
+## Reproducibility
+
+Run `node --test tests/directory.test.js` to check data parsing, filter semantics, and exports. Run `python3 scripts/build-official-checks.py --check` to check the static shortlist; regenerate it after changing the CSV.

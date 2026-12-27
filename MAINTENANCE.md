@@ -14,3 +14,8 @@
 - Verify a published listing by viewing its public page, observing the actual outbound destination, and checking HTML link rel and robots directives when observable. The [evidence checker](backlink-checker.html) analyzes supplied HTML only; it does not prove indexing or ranking impact.
 - Keep source attribution up to date and never publish credentials, private contacts, internal campaign records or receipt IDs.
 - Check outdated sources periodically and mark uncertainty explicitly. See [the source registry](SOURCES.md).
+
+## 4. Reproducibility and citation
+- Update DATA-DICTIONARY.md when schema semantics change; keep source dates separate from the project publication date.
+- Run the JavaScript tests and regenerate the static official-source page after an evidence change. Update CHANGELOG.md with the actual verified counts. Do not synthesize DA/DR or claim that a nofollow link has no effect.
+- Keep the upstream attribution and the citation file; use stable commit links for references.

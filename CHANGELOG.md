@@ -1,0 +1,10 @@
+# Changelog
+
+## 2026-12-27 — Evidence-first directory refresh
+
+- Catalog: 3,653 public channel records, including 11 official-source checks and 3,642 leads.
+- Consolidated 22 reviewed upstream repositories into the source registry; added 36 unique records and refreshed 13 existing source-reported conditions.
+- Added search by pricing evidence, submission method, badge evidence, source, audience and verification status; results can be sorted and shared as URLs.
+- Added filtered CSV and JSON exports, with formula-text safety for spreadsheet exports.
+- Added a no-JavaScript official-source page with stable row anchors and explicit limitations.
+- Added citation metadata, data dictionary and reproducible tests. These changes do not claim additional verified submissions.

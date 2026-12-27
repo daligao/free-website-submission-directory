@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this catalog in research or writing, please cite the repository and the specific version or commit used, and retain applicable upstream data credits."
+title: "Free Website Submission Directory"
+type: dataset
+authors:
+  - name: "Free Website Submission Directory contributors"
+repository-code: "https://github.com/daligao/free-website-submission-directory"
+url: "https://daligao.github.io/free-website-submission-directory/"
+abstract: "A public, source-attributed catalog of independent website and tool submission routes, distinguishing official-source checks from unverified source leads. It is not a verified backlink list."
+version: "2026.12.27"
+date-released: 2026-12-27
+keywords:
+  - directories
+  - independent websites
+  - web tools
+  - public datasets
+  - source verification
