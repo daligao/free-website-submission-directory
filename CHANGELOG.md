@@ -16,3 +16,7 @@
 ## 2026-12-27 — Form and sign-in checks
 
 - Eight further official checks: Navbar Gallery and YouMightNotNeed public forms; ToolRain, Same Product, So Product, Product Hot, ShipThing and Launch Ranking redirect to sign-in. Pricing behind sign-in remains unverified. Now 24 official checks and 3,629 source leads.
+
+## 2026-12-27 — Eligibility and route corrections
+
+- Added 25 dated official-source checks, recording sign-in gates, mandatory badges or return links, narrower audience scopes, temporary submission pause and a permanently closed platform. The catalog now has 49 official-source checks and 3,604 leads. No submission outcomes or personal information are included.
