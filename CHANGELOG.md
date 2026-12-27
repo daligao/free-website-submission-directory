@@ -70,3 +70,5 @@
 - Updated 29 official-source routes, recording sign-in, submission holds, public-metrics eligibility, paid badge-free alternatives, and required interactions. Catalog now includes 303 official-source checks and 3,350 source leads.
 
 - 2026-12-27: Refreshed 23 official submission routes and terms, including account requirements, badge conditions, closed queues, editorial forms, and optional paid plans.
+
+- 2026-12-27: Rechecked 25 official routes, including renamed services, signup requirements, free queues and unavailable listing programs.
