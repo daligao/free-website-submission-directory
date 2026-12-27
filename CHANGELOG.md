@@ -44,3 +44,7 @@
 ## 2026-12-27 — Directory route and eligibility verification
 
 - Refreshed 13 public-source checks, including a read-only directory, account requirements, scope, and reported routes. Added 13 newly checked records. Now 175 official-source checks and 3,478 source leads. No private submission data included.
+
+## 2026-12-27 — Editorial and launch submission checks
+
+- Updated 18 public-source conditions, including a public AI-tool review form, account requirements, vote or badge requirements and paused submissions. Added 16 newly checked records. Now 191 official-source checks and 3,462 source leads. No private submission data included.
