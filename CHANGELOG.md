@@ -74,3 +74,5 @@
 - 2026-12-27: Rechecked 25 official routes, including renamed services, signup requirements, free queues and unavailable listing programs.
 
 - 2026-12-27: Added 16 further official-source submission requirement checks, including account, scope and free listing conditions. Total: 367 official-source checks, 3,286 source leads.
+
+- 2026-12-27: Recorded 21 further public submission conditions: login gates, return-link requirements, paid pricing and a domain alias. Total: 388 official-source checks, 3,265 source leads. No private outcomes are included.
