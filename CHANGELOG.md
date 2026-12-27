@@ -8,3 +8,7 @@
 - Added filtered CSV and JSON exports, with formula-text safety for spreadsheet exports.
 - Added a no-JavaScript official-source page with stable row anchors and explicit limitations.
 - Added citation metadata, data dictionary and reproducible tests. These changes do not claim additional verified submissions.
+
+## 2026-12-27 — Official-route evidence follow-up
+
+- Added five official-source checks (OkSaaS, SaaSWall, saasuji, Shortlist SaaS, Slocco); 16 checked routes and 3,637 leads in total. The distinction between no-login routes and free schemes that still require a login or badge is preserved. Added a static CSV of the official checks.
