@@ -20,3 +20,7 @@
 ## 2026-12-27 — Eligibility and route corrections
 
 - Added 25 dated official-source checks, recording sign-in gates, mandatory badges or return links, narrower audience scopes, temporary submission pause and a permanently closed platform. The catalog now has 49 official-source checks and 3,604 leads. No submission outcomes or personal information are included.
+
+## 2026-12-27 — Editorial, account and voting requirements
+
+- Added 20 dated public-source checks, including creative editorial routes, account gates, paid-only listings and conditional free launches. Now 69 official checks and 3,584 source leads. No private submission outcomes are included.
