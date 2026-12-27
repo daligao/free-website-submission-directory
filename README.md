@@ -5,12 +5,18 @@ A searchable directory of places to submit an independent website or tool.
 
 ## What is in the list?
 
-**3,617 public channels**, deduplicated by domain.
+**3,653 public channels**, deduplicated by domain.
 
-- **10 official-source checks:** we reviewed the platform's own pricing, submission page, or documentation. We did not submit to every platform or complete every form.
-- **3,607 source leads:** public candidate links, not individually checked. Some sources report a free route; others do not state pricing. A reference page may not be a submission form. Before using a lead, check pricing, eligibility, and badge or return-link rules on the official site.
+- **11 official-source checks:** we reviewed the platform's own pricing, submission page, or documentation. We did not submit to every platform or complete every form.
+- **3,642 source leads:** public candidate links, not individually checked. Some sources report a free route; others do not state pricing. A reference page may not be a submission form. Before using a lead, check pricing, eligibility, and badge or return-link rules on the official site.
 
 The directory does not promise publication, a followed link, indexing, rankings, or traffic. A submission receipt is not evidence of a live backlink.
+
+## Source registry and maintenance
+
+[Upstream sources and integration status](./SOURCES.md) · [How to maintain and verify the directory](./MAINTENANCE.md).
+
+The December 27 update adds 36 unique public-source leads or checked routes and refreshes source-reported free and badge evidence for 13 existing records. The vast majority of entries still require official verification before use.
 
 ## Free backlink evidence checker
 
