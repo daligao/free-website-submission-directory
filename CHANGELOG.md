@@ -32,3 +32,7 @@
 ## 2026-12-27 — Audience requirements and submission route refresh
 
 - Added 22 official-source checks covering account gates, free editorial forms, API and open-source scope, hosted-file requirements, geographic rules, and badge verification. Now 111 official checks and 3,542 source leads. No private submission data included.
+
+## 2026-12-27 — Submission eligibility and review conditions
+
+- Added 27 dated official-source checks covering login, required badges, narrow developer and mobile-app scope, and long review estimates. Now 138 official checks and 3,515 source leads. No private submission data is included.
