@@ -12,3 +12,7 @@
 ## 2026-12-27 — Official-route evidence follow-up
 
 - Added five official-source checks (OkSaaS, SaaSWall, saasuji, Shortlist SaaS, Slocco); 16 checked routes and 3,637 leads in total. The distinction between no-login routes and free schemes that still require a login or badge is preserved. Added a static CSV of the official checks.
+
+## 2026-12-27 — Form and sign-in checks
+
+- Eight further official checks: Navbar Gallery and YouMightNotNeed public forms; ToolRain, Same Product, So Product, Product Hot, ShipThing and Launch Ranking redirect to sign-in. Pricing behind sign-in remains unverified. Now 24 official checks and 3,629 source leads.
