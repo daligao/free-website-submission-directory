@@ -36,3 +36,7 @@
 ## 2026-12-27 — Submission eligibility and review conditions
 
 - Added 27 dated official-source checks covering login, required badges, narrow developer and mobile-app scope, and long review estimates. Now 138 official checks and 3,515 source leads. No private submission data is included.
+
+## 2026-12-27 — Launch eligibility and account checks
+
+- Refreshed 25 public-source checks covering account gates, free launch queues, required badges, social-profile requests, and source eligibility. Added 24 newly checked records. Now 162 official-source checks and 3,491 source leads. No private submission data included.
