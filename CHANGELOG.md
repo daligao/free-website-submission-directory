@@ -24,3 +24,7 @@
 ## 2026-12-27 — Editorial, account and voting requirements
 
 - Added 20 dated public-source checks, including creative editorial routes, account gates, paid-only listings and conditional free launches. Now 69 official checks and 3,584 source leads. No private submission outcomes are included.
+
+## 2026-12-27 — Free-route eligibility and form checks
+
+- Updated 20 public-source checks, distinguishing image validation, account gates, mandatory badges, review networks, narrowly scoped eligibility and suspended free routes. The catalog has 89 official-source checks and 3,564 source leads. No personal or private submission data is included.
