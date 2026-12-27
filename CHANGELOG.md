@@ -40,3 +40,7 @@
 ## 2026-12-27 — Launch eligibility and account checks
 
 - Refreshed 25 public-source checks covering account gates, free launch queues, required badges, social-profile requests, and source eligibility. Added 24 newly checked records. Now 162 official-source checks and 3,491 source leads. No private submission data included.
+
+## 2026-12-27 — Directory route and eligibility verification
+
+- Refreshed 13 public-source checks, including a read-only directory, account requirements, scope, and reported routes. Added 13 newly checked records. Now 175 official-source checks and 3,478 source leads. No private submission data included.
