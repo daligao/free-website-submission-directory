@@ -60,3 +60,7 @@
 ## 2026-12-27 — Free route restrictions and pricing audit
 
 - Updated 18 public source conditions, including fee, sign-in, required build details, and editorial limitations. Catalog remains 3,653 records: 253 official-source checks and 3,400 leads.
+
+## 2026-12-27 — Submission, eligibility and actual pricing checks
+
+- Updated 21 official-source routes. Distinguishes direct forms with unstated fees, a payment-only route behind a free claim, account-required free routes, paused applications, and narrowly eligible directories. Catalog now includes 274 official-source checks and 3,379 source leads.
