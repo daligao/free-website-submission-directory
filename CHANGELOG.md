@@ -52,3 +52,7 @@
 ## 2026-12-27 — Submission route and eligibility checks
 
 - Updated 25 public official route conditions including paid, login, reciprocal-link, manual-only, and editorial review restrictions. Catalog remains 3,653 records: 216 official-source checks and 3,437 leads.
+
+## 2026-12-27 — Editor-reviewed listing routes
+
+- Updated 19 public submission conditions, including open free editing routes, sign-in requirements, and editorial scope limits. Catalog remains 3,653 records: 235 official-source checks and 3,418 leads.
