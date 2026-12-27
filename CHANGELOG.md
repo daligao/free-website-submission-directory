@@ -28,3 +28,7 @@
 ## 2026-12-27 — Free-route eligibility and form checks
 
 - Updated 20 public-source checks, distinguishing image validation, account gates, mandatory badges, review networks, narrowly scoped eligibility and suspended free routes. The catalog has 89 official-source checks and 3,564 source leads. No personal or private submission data is included.
+
+## 2026-12-27 — Audience requirements and submission route refresh
+
+- Added 22 official-source checks covering account gates, free editorial forms, API and open-source scope, hosted-file requirements, geographic rules, and badge verification. Now 111 official checks and 3,542 source leads. No private submission data included.
