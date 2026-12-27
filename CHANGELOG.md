@@ -64,3 +64,7 @@
 ## 2026-12-27 — Submission, eligibility and actual pricing checks
 
 - Updated 21 official-source routes. Distinguishes direct forms with unstated fees, a payment-only route behind a free claim, account-required free routes, paused applications, and narrowly eligible directories. Catalog now includes 274 official-source checks and 3,379 source leads.
+
+## 2026-12-27 — Independent launch requirements
+
+- Updated 29 official-source routes, recording sign-in, submission holds, public-metrics eligibility, paid badge-free alternatives, and required interactions. Catalog now includes 303 official-source checks and 3,350 source leads.
