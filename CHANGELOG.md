@@ -72,3 +72,5 @@
 - 2026-12-27: Refreshed 23 official submission routes and terms, including account requirements, badge conditions, closed queues, editorial forms, and optional paid plans.
 
 - 2026-12-27: Rechecked 25 official routes, including renamed services, signup requirements, free queues and unavailable listing programs.
+
+- 2026-12-27: Added 16 further official-source submission requirement checks, including account, scope and free listing conditions. Total: 367 official-source checks, 3,286 source leads.
