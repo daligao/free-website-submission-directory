@@ -132,3 +132,7 @@
 ## 2026-12-28 — Agent API and product eligibility
 
 - Checked five official routes (one new, four refreshed), distinguishing nofollow API submission, badge-conditioned free listings, open-source eligibility, membership and creator-friendly AI submissions. Total 3,769 public channels, 658 official-source checks and 3,111 source leads. No private activity or publication claims.
+
+## 2026-12-29 — Editorial eligibility and pricing checks
+
+- Seven official-source checks (six new, one refreshed) distinguish free applications from paid publication, a free nofollow gallery route, original guest contributions, photography standards and restricted eligibility. Total 3,775 public channels, 665 official-source checks and 3,110 source leads. No private contact details, submission history, or publication claims.
