@@ -152,3 +152,7 @@
 ## 2026-12-29 — AI directory submission evidence
 
 - Refreshed 13 official public routes, including free editorial pricing, optional badges, mandatory membership and explicit human-verification conditions. Added 10 unique channels. Catalog: 3,799 channels, 698 official-source checks, 3,101 leads. No private submission data.
+
+## 2026-12-29 — Submission route and eligibility checks
+
+- Ten official source checks distinguish free ranked editorial queues, open recommendation forms, mobile-only eligibility, sign-in and reciprocal-link conditions. The catalog has 3,802 public channels, 708 official-source checks and 3,094 source leads. No private submission or contact data included.
