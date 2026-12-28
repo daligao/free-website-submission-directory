@@ -112,3 +112,7 @@
 ## 2026-12-28 — Multilingual and research-resource eligibility
 
 - Reviewed 16 public official pages for language-specific tools, freelancer resources, research planning, closed intake, restrictions on self-recommendation, and paid-only routes (15 new records, 1 updated). Total 3,687 public channel records, 565 official-source checks and 3,122 source leads. No private submissions or contact information included.
+
+## 2026-12-28 — Language, business, and community-resource routes
+
+- Reviewed 23 public official source pages (23 new records, 0 updated), documenting resource suggestions, eligibility and licensing restrictions, and explicit exclusions for promotional and vendor submissions. Total 3,710 public channel records, 588 official-source checks and 3,122 source leads. No private submissions, personal contact data or publication claims.

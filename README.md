@@ -5,9 +5,9 @@ A searchable directory of places to submit an independent website or tool.
 
 ## What is in the list?
 
-**3,687 public channels**, deduplicated by domain.
+**3,710 public channels**, deduplicated by domain.
 
-- **565 official-source checks:** we reviewed the platform's own pricing, submission page, or documentation. We did not submit to every platform or complete every form.
+- **588 official-source checks:** we reviewed the platform's own pricing, submission page, or documentation. We did not submit to every platform or complete every form.
 - **3,122 source leads:** public candidate links, not individually checked. Some sources report a free route; others do not state pricing. A reference page may not be a submission form. Before using a lead, check pricing, eligibility, and badge or return-link rules on the official site.
 
 The directory does not promise publication, a followed link, indexing, rankings, or traffic. A submission receipt is not evidence of a live backlink.
