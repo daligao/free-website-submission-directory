@@ -78,3 +78,5 @@
 - 2026-12-27: Recorded 21 further public submission conditions: login gates, return-link requirements, paid pricing and a domain alias. Total: 388 official-source checks, 3,265 source leads. No private outcomes are included.
 
 - 2026-12-28: Refreshed 38 official submission routes and conditions, including editorial suggestion forms, login, account and badge requirements, paid-only listings, paused forms, and inactive domains. Total: 426 official-source checks, 3,227 source leads. Private submissions and receipts are not published.
+
+- 2026-12-28: Refreshed 27 public submission routes and terms, including free editorial forms, paid-only updates, login, image requirements, return links and eligibility. Total: 453 official-source checks, 3,200 source leads. No private submission outcomes included.
