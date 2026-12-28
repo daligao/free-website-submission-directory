@@ -80,3 +80,7 @@
 - 2026-12-28: Refreshed 38 official submission routes and conditions, including editorial suggestion forms, login, account and badge requirements, paid-only listings, paused forms, and inactive domains. Total: 426 official-source checks, 3,227 source leads. Private submissions and receipts are not published.
 
 - 2026-12-28: Refreshed 27 public submission routes and terms, including free editorial forms, paid-only updates, login, image requirements, return links and eligibility. Total: 453 official-source checks, 3,200 source leads. No private submission outcomes included.
+
+## 2026-12-28 — Directory eligibility and route checks
+
+- Reviewed 12 official pages for login, paid review, deal-only, redirect and editorial-scope conditions. Catalog now has 465 official-source checks and 3,188 source leads. No submission or indexing claims.
