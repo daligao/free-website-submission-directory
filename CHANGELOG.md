@@ -148,3 +148,7 @@
 ## 2026-12-29 — AI directory public route checks
 
 - 15 official-source checks (9 new) clarify free editorial routes, optional upgrades and login gates. Total 3,789 channels, 687 official-source checks and 3,102 leads. No private submission history.
+
+## 2026-12-29 — AI directory submission evidence
+
+- Refreshed 13 official public routes, including free editorial pricing, optional badges, mandatory membership and explicit human-verification conditions. Added 10 unique channels. Catalog: 3,799 channels, 698 official-source checks, 3,101 leads. No private submission data.
