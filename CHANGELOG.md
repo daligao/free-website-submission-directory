@@ -124,3 +124,7 @@
 ## 2026-12-28 — Vendor and education resource scope
 
 - Reviewed 19 official public pages (13 new, 6 refreshed), documenting vendor-specific restrictions, paused intake, account requirements, curriculum constraints, and explicit promotional exclusions. Total 3,749 public channels, 634 official-source checks and 3,115 source leads. No private submissions, personal contact data, or publication claims.
+
+## 2026-12-28 — Remote work and planning resources
+
+- Reviewed 19 public official pages (19 new, 0 refreshed), documenting explicit tool suggestions, editorial submissions, closed intake, member accounts and internal tool requests. Total 3,768 public channels, 653 official-source checks and 3,115 source leads. No private submissions, personal contacts, or publication claims.
