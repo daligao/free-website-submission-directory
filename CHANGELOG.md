@@ -96,3 +96,7 @@
 ## 2026-12-28 — Editorial eligibility and pricing refresh
 
 - Added nine official checks for paid design and AI listings, a parked domain, sign-in requirements, a free provider profile, mandatory badges and narrower editorial requirements. Now 518 official-source checks and 3,135 source leads. No private submissions or personal information included.
+
+## 2026-12-28 — Specialist editorial and community review
+
+- Checked eight public rules covering education technology listings, health app review, editorial submissions, newsletter sponsorships, and restrictions on promotion in student communities. 526 official-source checks and 3,127 source leads. No submission claims.
