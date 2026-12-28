@@ -144,3 +144,7 @@
 ## 2026-12-29 — Free AI listing, marketing queue, and awards fees
 
 - Three official-source checks (two new, one refreshed) distinguish a no-badge nofollow option, a marketing editorial waitlist, and paid contest entries. Total 3,780 public channels, 672 official checks and 3,108 source leads. No private submission data.
+
+## 2026-12-29 — AI directory public route checks
+
+- 15 official-source checks (9 new) clarify free editorial routes, optional upgrades and login gates. Total 3,789 channels, 687 official-source checks and 3,102 leads. No private submission history.
