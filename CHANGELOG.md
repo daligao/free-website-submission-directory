@@ -84,3 +84,7 @@
 ## 2026-12-28 — Directory eligibility and route checks
 
 - Reviewed 12 official pages for login, paid review, deal-only, redirect and editorial-scope conditions. Catalog now has 465 official-source checks and 3,188 source leads. No submission or indexing claims.
+
+## 2026-12-28 — Editorial and reader-resource routes
+
+- Checked 15 official editorial contact and contributor routes, distinguishing genuine product pitches, article requirements, paid packages, and paused or unconfirmed intake. Total 480 official checks; 3,173 source leads. No submission or publication claims.
