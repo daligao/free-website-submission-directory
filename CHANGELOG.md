@@ -104,3 +104,7 @@
 ## 2026-12-28 — Free review routes and editorial requirements
 
 - Added six independently sourced public channel records and checked one existing paid submission service. The catalog now has 3,659 channels, 533 official-source checks and 3,126 source leads. Added evidence for long queues, non-indexed free pages, personal owner confirmation, and editorial pitches. No private submissions or contact data included.
+
+## 2026-12-28 — Writer and creative-resource routes
+
+- Reviewed 16 public official pages for productivity and creative resources, author resource scope, editorial suggestions, paid seller accounts, and submission form eligibility (13 new records, 3 updated). Total 3,672 public channel records, 549 official-source checks and 3,123 source leads. No private submission outcomes or contact information included.
