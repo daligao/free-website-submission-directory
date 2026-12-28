@@ -100,3 +100,7 @@
 ## 2026-12-28 — Specialist editorial and community review
 
 - Checked eight public rules covering education technology listings, health app review, editorial submissions, newsletter sponsorships, and restrictions on promotion in student communities. 526 official-source checks and 3,127 source leads. No submission claims.
+
+## 2026-12-28 — Free review routes and editorial requirements
+
+- Added six independently sourced public channel records and checked one existing paid submission service. The catalog now has 3,659 channels, 533 official-source checks and 3,126 source leads. Added evidence for long queues, non-indexed free pages, personal owner confirmation, and editorial pitches. No private submissions or contact data included.
