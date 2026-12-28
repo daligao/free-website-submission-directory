@@ -88,3 +88,7 @@
 ## 2026-12-28 — Editorial and reader-resource routes
 
 - Checked 15 official editorial contact and contributor routes, distinguishing genuine product pitches, article requirements, paid packages, and paused or unconfirmed intake. Total 480 official checks; 3,173 source leads. No submission or publication claims.
+
+## 2026-12-28 — Vendor, education, and launch-route requirements
+
+- Checked 29 public official sources, recording free profiles, account and business-details requirements, closed submissions, reciprocal badges, vote requirements, editorial exclusions and scope. Total 509 official checks; 3,144 source leads. No private outreach records or submission outcomes included.
