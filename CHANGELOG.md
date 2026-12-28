@@ -128,3 +128,7 @@
 ## 2026-12-28 — Remote work and planning resources
 
 - Reviewed 19 public official pages (19 new, 0 refreshed), documenting explicit tool suggestions, editorial submissions, closed intake, member accounts and internal tool requests. Total 3,768 public channels, 653 official-source checks and 3,115 source leads. No private submissions, personal contacts, or publication claims.
+
+## 2026-12-28 — Agent API and product eligibility
+
+- Checked five official routes (one new, four refreshed), distinguishing nofollow API submission, badge-conditioned free listings, open-source eligibility, membership and creator-friendly AI submissions. Total 3,769 public channels, 658 official-source checks and 3,111 source leads. No private activity or publication claims.
