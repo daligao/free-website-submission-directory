@@ -140,3 +140,7 @@
 ## 2026-12-29 — Paid listings and open-source gates
 
 - Four official-source checks (three new, one refreshed) clarify paid-only web directories and free routes restricted by project licensing or income model. Total 3,778 public channels, 669 official-source checks and 3,109 source leads. No private submission details.
+
+## 2026-12-29 — Free AI listing, marketing queue, and awards fees
+
+- Three official-source checks (two new, one refreshed) distinguish a no-badge nofollow option, a marketing editorial waitlist, and paid contest entries. Total 3,780 public channels, 672 official checks and 3,108 source leads. No private submission data.
