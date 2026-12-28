@@ -108,3 +108,7 @@
 ## 2026-12-28 — Writer and creative-resource routes
 
 - Reviewed 16 public official pages for productivity and creative resources, author resource scope, editorial suggestions, paid seller accounts, and submission form eligibility (13 new records, 3 updated). Total 3,672 public channel records, 549 official-source checks and 3,123 source leads. No private submission outcomes or contact information included.
+
+## 2026-12-28 — Multilingual and research-resource eligibility
+
+- Reviewed 16 public official pages for language-specific tools, freelancer resources, research planning, closed intake, restrictions on self-recommendation, and paid-only routes (15 new records, 1 updated). Total 3,687 public channel records, 565 official-source checks and 3,122 source leads. No private submissions or contact information included.
