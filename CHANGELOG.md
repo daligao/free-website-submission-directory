@@ -92,3 +92,7 @@
 ## 2026-12-28 — Vendor, education, and launch-route requirements
 
 - Checked 29 public official sources, recording free profiles, account and business-details requirements, closed submissions, reciprocal badges, vote requirements, editorial exclusions and scope. Total 509 official checks; 3,144 source leads. No private outreach records or submission outcomes included.
+
+## 2026-12-28 — Editorial eligibility and pricing refresh
+
+- Added nine official checks for paid design and AI listings, a parked domain, sign-in requirements, a free provider profile, mandatory badges and narrower editorial requirements. Now 518 official-source checks and 3,135 source leads. No private submissions or personal information included.
