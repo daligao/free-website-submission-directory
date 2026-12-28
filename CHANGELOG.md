@@ -156,3 +156,7 @@
 ## 2026-12-29 — Submission route and eligibility checks
 
 - Ten official source checks distinguish free ranked editorial queues, open recommendation forms, mobile-only eligibility, sign-in and reciprocal-link conditions. The catalog has 3,802 public channels, 708 official-source checks and 3,094 source leads. No private submission or contact data included.
+
+## 2026-12-29 — Editorial eligibility and free routes
+
+- 16 official-source checks distinguish free editorial queues, business or agent-only scope, sign-in, legal terms and a paused route. The catalog has 3,812 public channels, 724 official-source checks and 3,088 source leads. No private outcome data included.
