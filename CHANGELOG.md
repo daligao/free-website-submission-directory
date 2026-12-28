@@ -120,3 +120,7 @@
 ## 2026-12-28 — Creative, educational, and wellbeing resource evidence
 
 - Reviewed 27 official public pages (26 new, 1 refreshed), documenting narrow resource scopes, open-licensing requirements, account and ownership checks, and editorial options. Total 3,736 public channels, 615 official-source checks and 3,121 source leads. No private submissions, personal contact data, or publication claims.
+
+## 2026-12-28 — Vendor and education resource scope
+
+- Reviewed 19 official public pages (13 new, 6 refreshed), documenting vendor-specific restrictions, paused intake, account requirements, curriculum constraints, and explicit promotional exclusions. Total 3,749 public channels, 634 official-source checks and 3,115 source leads. No private submissions, personal contact data, or publication claims.
