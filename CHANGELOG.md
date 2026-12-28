@@ -136,3 +136,7 @@
 ## 2026-12-29 — Editorial eligibility and pricing checks
 
 - Seven official-source checks (six new, one refreshed) distinguish free applications from paid publication, a free nofollow gallery route, original guest contributions, photography standards and restricted eligibility. Total 3,775 public channels, 665 official-source checks and 3,110 source leads. No private contact details, submission history, or publication claims.
+
+## 2026-12-29 — Paid listings and open-source gates
+
+- Four official-source checks (three new, one refreshed) clarify paid-only web directories and free routes restricted by project licensing or income model. Total 3,778 public channels, 669 official-source checks and 3,109 source leads. No private submission details.
