@@ -188,3 +188,7 @@
 ## 2026-12-29 — Testing exchanges and listing fees
 
 - Added or refreshed six official-source records covering account-based usability testing, paid-only listings, repository submissions, free AI review and optional badge/email-confirmation routes. Catalog: 3,860 public channels, 795 official-source checks and 3,065 source leads. No private submission details included.
+
+## 2026-12-30 — Independent maker and regional eligibility
+
+- Added or refreshed 15 official-source records for international product listing, free AI review, account gates, game and MCP-specific routes, Japanese-language tools and French-language eligibility. Catalog: 3,872 public channels, 810 official-source checks, 3,062 source leads. No private submission details included.
