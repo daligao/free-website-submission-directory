@@ -180,3 +180,7 @@
 ## 2026-12-29 — Free API routes, review terms and badge limits
 
 - Added or refreshed 14 official-source records for free review, instant API listings, optional or required ownership/badge conditions, current fees and specialist scope. Catalog: 3,847 public channels, 780 official-source checks, 3,067 source leads. No private contact, claim credentials or publication outcomes included.
+
+## 2026-12-29 — Freebie, indie app and editorial eligibility checks
+
+- Added nine dated official-source records for public freebie forms, email-only designer resources, indie app account requirements, paid AI listings and scholarly/editorial limits. Catalog: 3,856 public channels, 789 official-source checks and 3,067 source leads. No submission outcomes or personal contact data included.
