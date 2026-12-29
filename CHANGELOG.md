@@ -168,3 +168,7 @@
 ## 2026-12-29 — Free downloads and specialist eligibility
 
 - Six official-source checks distinguish no-fee digital downloads, AI editorial review, education provider registration, a paid award and art-only scope. Catalog: 3,826 public channels, 740 official-source checks and 3,086 source leads. No private submission information included.
+
+## 2026-12-29 — Review, pricing and education eligibility checks
+
+- Added or refreshed 13 official-source records, including free queue terms, account-only submissions, paid routes, editorial design galleries, and education-specific eligibility. The catalog now has 3,828 records: 752 official-source checks and 3,076 source leads. No private contact or submission outcome data is included.
