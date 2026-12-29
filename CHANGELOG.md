@@ -176,3 +176,7 @@
 ## 2026-12-29 — Specialist scope, fee and sign-in checks
 
 - Added or refreshed 14 official records covering specialist categories, a paused site, public pricing, account requirements and restrictions on automated access. Catalog: 3,834 public channels, 766 official-source checks, 3,068 source leads. No private contact or submission outcomes included.
+
+## 2026-12-29 — Free API routes, review terms and badge limits
+
+- Added or refreshed 14 official-source records for free review, instant API listings, optional or required ownership/badge conditions, current fees and specialist scope. Catalog: 3,847 public channels, 780 official-source checks, 3,067 source leads. No private contact, claim credentials or publication outcomes included.
