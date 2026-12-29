@@ -164,3 +164,7 @@
 ## 2026-12-29 — Education and web resource routes
 
 - Ten official-source checks distinguish free account-based review, contribution routes, public forms with unspecified prices, and contradictory free-tier conditions. The catalog has 3,821 public channels, 734 official-source checks and 3,087 source leads. No private outcome data included.
+
+## 2026-12-29 — Free downloads and specialist eligibility
+
+- Six official-source checks distinguish no-fee digital downloads, AI editorial review, education provider registration, a paid award and art-only scope. Catalog: 3,826 public channels, 740 official-source checks and 3,086 source leads. No private submission information included.
