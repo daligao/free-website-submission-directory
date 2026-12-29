@@ -184,3 +184,7 @@
 ## 2026-12-29 — Freebie, indie app and editorial eligibility checks
 
 - Added nine dated official-source records for public freebie forms, email-only designer resources, indie app account requirements, paid AI listings and scholarly/editorial limits. Catalog: 3,856 public channels, 789 official-source checks and 3,067 source leads. No submission outcomes or personal contact data included.
+
+## 2026-12-29 — Testing exchanges and listing fees
+
+- Added or refreshed six official-source records covering account-based usability testing, paid-only listings, repository submissions, free AI review and optional badge/email-confirmation routes. Catalog: 3,860 public channels, 795 official-source checks and 3,065 source leads. No private submission details included.
