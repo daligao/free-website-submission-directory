@@ -172,3 +172,7 @@
 ## 2026-12-29 — Review, pricing and education eligibility checks
 
 - Added or refreshed 13 official-source records, including free queue terms, account-only submissions, paid routes, editorial design galleries, and education-specific eligibility. The catalog now has 3,828 records: 752 official-source checks and 3,076 source leads. No private contact or submission outcome data is included.
+
+## 2026-12-29 — Specialist scope, fee and sign-in checks
+
+- Added or refreshed 14 official records covering specialist categories, a paused site, public pricing, account requirements and restrictions on automated access. Catalog: 3,834 public channels, 766 official-source checks, 3,068 source leads. No private contact or submission outcomes included.
