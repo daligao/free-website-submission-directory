@@ -196,3 +196,7 @@
 ## 2026-12-30 — Education resources and submission conditions
 
 - Added or refreshed seven official-source records for editorial tool listings, conditional free routes, sign-in and paid submission gates, and specialist education and cultural recommendations. Catalog: 3,878 public channels, 817 official-source checks, 3,061 source leads. No personal contact or submission outcomes included.
+
+## 2026-12-30 — Homeschool resource and listing eligibility
+
+- Added seven public official-source records covering volunteer editorial listings, region and creator eligibility, return links, login and email-confirmation requirements. Catalog: 3,885 public channels, 824 official-source checks, 3,061 source leads. No private contact data or submission outcomes.
