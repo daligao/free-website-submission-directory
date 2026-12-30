@@ -192,3 +192,7 @@
 ## 2026-12-30 — Independent maker and regional eligibility
 
 - Added or refreshed 15 official-source records for international product listing, free AI review, account gates, game and MCP-specific routes, Japanese-language tools and French-language eligibility. Catalog: 3,872 public channels, 810 official-source checks, 3,062 source leads. No private submission details included.
+
+## 2026-12-30 — Education resources and submission conditions
+
+- Added or refreshed seven official-source records for editorial tool listings, conditional free routes, sign-in and paid submission gates, and specialist education and cultural recommendations. Catalog: 3,878 public channels, 817 official-source checks, 3,061 source leads. No personal contact or submission outcomes included.
